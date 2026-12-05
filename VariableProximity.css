@@ -1,0 +1,32 @@
+/* ============================================================
+   VARIABLE PROXIMITY — Vanilla JS port of React Bits VariableProximity
+   ============================================================ */
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght@8..144,100..1000&display=swap');
+
+.variable-proximity {
+  font-family: 'Roboto Flex', sans-serif;
+}
+
+.variable-proximity [data-word] {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.variable-proximity [data-vp-letter] {
+  display: inline-block;
+  transform-origin: 50% 80%;
+  will-change: font-variation-settings;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
